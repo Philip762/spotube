@@ -63,7 +63,7 @@ class SpotubeNavigationBar extends HookConsumerWidget {
           children: [
             const Divider(),
             NavigationBar(
-              index: selectedIndex,
+              //index: selectedIndex,
               surfaceBlur: context.theme.surfaceBlur,
               surfaceOpacity: context.theme.surfaceOpacity,
               children: [
